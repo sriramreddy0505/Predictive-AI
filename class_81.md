@@ -44,7 +44,6 @@ For example:
 In Scikit-learn, one popular technique is Cost Complexity Pruning.
   7.What is Decision Tree Classifier?
 A Decision Tree Classifier is used when the output is a category or class.
-
 Examples:
 - Spam / Not Spam
 - Healthy / Diseased
